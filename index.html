@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Um Ano Com Ela</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Página Inicial -->
+    <div id="pagina-inicial" class="screen active">
+        <div class="header">Página Inicial</div>
+        <div class="intro-card">
+            <h1>UM ANO COM ELA</h1>
+            <p class="subtitle">ESTE É UM PEDACINHO DO MUNDO QUE VOCÊ TORNOU MAIS BONITO</p>
+            <button class="btn-viajar" onclick="showDepoimentos()">VIAJAR</button>
+        </div>
+    </div>
+
+    <!-- Depoimentos Fulano -->
+    <div id="depoimentos-fulano" class="screen">
+        <div class="header">Depoimentos fulano</div>
+        <div class="grid-container">
+            <button class="grid-btn" onclick="showDepoimento('fulano', 1)">01 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('fulano', 2)">02 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('fulano', 3)">03 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('fulano', 4)">04 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('fulano', 5)">05 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('fulano', 6)">06 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('fulano', 7)">07 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('fulano', 8)">08 FEV<br>CLIQUE<br>AQUI</button>
+        </div>
+        <button class="btn-voltar" onclick="showScreen('pagina-inicial')">VOLTAR</button>
+    </div>
+
+    <!-- Depoimento Fulano Detail -->
+    <div id="depoimento-fulano-detail" class="screen">
+        <div class="header">Depoimentos fulano</div>
+        <div class="depoimento-card">
+            <div class="depoimento-header">FULANO</div>
+            <div class="depoimento-content">
+                <p id="depoimento-fulano-text">EU SOU FULANO E DITO É CLARA.</p>
+            </div>
+            <button class="btn-circle" onclick="showScreen('depoimentos-fulano')">←</button>
+        </div>
+    </div>
+
+    <!-- Depoimentos Ciclano -->
+    <div id="depoimentos-ciclano" class="screen">
+        <div class="header">Depoimento ciclano</div>
+        <div class="grid-container">
+            <button class="grid-btn" onclick="showDepoimento('ciclano', 1)">01 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ciclano', 2)">02 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ciclano', 3)">03 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ciclano', 4)">04 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ciclano', 5)">05 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ciclano', 6)">06 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ciclano', 7)">07 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ciclano', 8)">08 FEV<br>CLIQUE<br>AQUI</button>
+        </div>
+        <button class="btn-voltar" onclick="showScreen('pagina-inicial')">VOLTAR</button>
+    </div>
+
+    <!-- Depoimento Ciclano Detail -->
+    <div id="depoimento-ciclano-detail" class="screen">
+        <div class="header">Depoimento ciclano</div>
+        <div class="depoimento-card">
+            <div class="depoimento-header">CICLANO</div>
+            <div class="depoimento-content">
+                <p id="depoimento-ciclano-text">EU SOU CICLANO E DITO É CLARA.</p>
+            </div>
+            <button class="btn-circle" onclick="showScreen('depoimentos-ciclano')">←</button>
+        </div>
+    </div>
+
+    <!-- Depoimentos Beltrano -->
+    <div id="depoimentos-beltrano" class="screen">
+        <div class="header">Depoimentos beltrano</div>
+        <div class="grid-container">
+            <button class="grid-btn" onclick="showDepoimento('beltrano', 1)">01 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('beltrano', 2)">02 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('beltrano', 3)">03 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('beltrano', 4)">04 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('beltrano', 5)">05 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('beltrano', 6)">06 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('beltrano', 7)">07 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('beltrano', 8)">08 FEV<br>CLIQUE<br>AQUI</button>
+        </div>
+        <button class="btn-voltar" onclick="showScreen('pagina-inicial')">VOLTAR</button>
+    </div>
+
+    <!-- Depoimento Beltrano Detail -->
+    <div id="depoimento-beltrano-detail" class="screen">
+        <div class="header">Depoimentos beltrano</div>
+        <div class="depoimento-card">
+            <div class="depoimento-header">BELTRANO</div>
+            <div class="depoimento-content">
+                <p id="depoimento-beltrano-text">EU SOU BELTRANO E DITO É CLARA.</p>
+            </div>
+            <button class="btn-circle" onclick="showScreen('depoimentos-beltrano')">←</button>
+        </div>
+    </div>
+
+    <!-- Depoimentos Ai Q Nao Sei -->
+    <div id="depoimentos-ainaosei" class="screen">
+        <div class="header">Depoimentos ai q nao sei</div>
+        <div class="grid-container">
+            <button class="grid-btn" onclick="showDepoimento('ainaosei', 1)">01 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ainaosei', 2)">02 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ainaosei', 3)">03 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ainaosei', 4)">04 JAN<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ainaosei', 5)">05 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ainaosei', 6)">06 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ainaosei', 7)">07 FEV<br>CLIQUE<br>AQUI</button>
+            <button class="grid-btn" onclick="showDepoimento('ainaosei', 8)">08 FEV<br>CLIQUE<br>AQUI</button>
+        </div>
+        <button class="btn-voltar" onclick="showScreen('pagina-inicial')">VOLTAR</button>
+    </div>
+
+    <!-- Depoimento Ai Q Nao Sei Detail -->
+    <div id="depoimento-ainaosei-detail" class="screen">
+        <div class="header">Depoimentos ai q nao sei</div>
+        <div class="depoimento-card">
+            <div class="depoimento-header">AI Q NAO SEI</div>
+            <div class="depoimento-content">
+                <p id="depoimento-ainaosei-text">E OU NAO SEI NOME E DITO AI.</p>
+            </div>
+            <button class="btn-circle" onclick="showScreen('depoimentos-ainaosei')">←</button>
+        </div>
+    </div>
+
+    <!-- Calendário -->
+    <div id="calendario" class="screen">
+        <div class="header">Calendário</div>
+        <div class="calendario-container">
+            <table class="calendario-table">
+                <thead>
+                    <tr>
+                        <th>Semana</th>
+                        <th>Segunda</th>
+                        <th>Terça</th>
+                        <th>Quarta</th>
+                        <th>Quinta</th>
+                        <th>Sexta</th>
+                        <th>Sábado</th>
+                        <th>Domingo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td class="highlight"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td class="highlight"></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td class="highlight"></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td class="highlight"></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+            <button class="btn-proximo" onclick="showScreen('pagina-inicial')">PRÓXIMO</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

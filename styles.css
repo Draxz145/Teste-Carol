@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #5a5a5a;
+    overflow-x: hidden;
+}
+
+.screen {
+    display: none;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.screen.active {
+    display: block;
+}
+
+.header {
+    background-color: #5a5a5a;
+    color: white;
+    padding: 10px 20px;
+    font-size: 14px;
+    margin: -20px -20px 20px -20px;
+}
+
+/* Página Inicial */
+#pagina-inicial {
+    background-color: #FFB6D9;
+}
+
+.intro-card {
+    background-color: #FFB6D9;
+    max-width: 300px;
+    padding: 60px 40px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.intro-card h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.intro-card .subtitle {
+    font-size: 10px;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.btn-viajar {
+    background-color: #FF69B4;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+.btn-viajar:hover {
+    background-color: #FF1493;
+}
+
+/* Depoimentos Grid */
+#depoimentos-fulano,
+#depoimentos-ciclano,
+#depoimentos-beltrano,
+#depoimentos-ainaosei {
+    background-color: #FFB6D9;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+.grid-btn {
+    background-color: white;
+    border: 2px solid #FF69B4;
+    padding: 20px 10px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1.4;
+    color: #333;
+}
+
+.grid-btn:hover {
+    background-color: #FFE6F0;
+}
+
+.btn-voltar {
+    background-color: #FF69B4;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    letter-spacing: 1px;
+}
+
+.btn-voltar:hover {
+    background-color: #FF1493;
+}
+
+/* Depoimento Detail */
+#depoimento-fulano-detail,
+#depoimento-ciclano-detail,
+#depoimento-beltrano-detail,
+#depoimento-ainaosei-detail {
+    background-color: #FFB6D9;
+}
+
+.depoimento-card {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.depoimento-header {
+    background-color: #FF69B4;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.depoimento-content {
+    padding: 60px 40px;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.depoimento-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.btn-circle {
+    background-color: #FF69B4;
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    display: block;
+    margin: -25px auto 20px auto;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.btn-circle:hover {
+    background-color: #FF1493;
+}
+
+/* Calendário */
+#calendario {
+    background-color: #FFB6D9;
+}
+
+.calendario-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.calendario-table {
+    width: 100%;
+    background-color: white;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    border: 2px solid #333;
+}
+
+.calendario-table th,
+.calendario-table td {
+    border: 1px solid #333;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.calendario-table th {
+    background-color: white;
+    font-weight: bold;
+}
+
+.calendario-table td.highlight {
+    background-color: #FFFF99;
+}
+
+.btn-proximo {
+    background-color: #FF69B4;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    letter-spacing: 1px;
+}
+
+.btn-proximo:hover {
+    background-color: #FF1493;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .calendario-table {
+        font-size: 10px;
+    }
+    
+    .calendario-table th,
+    .calendario-table td {
+        padding: 10px 5px;
+    }
+}
